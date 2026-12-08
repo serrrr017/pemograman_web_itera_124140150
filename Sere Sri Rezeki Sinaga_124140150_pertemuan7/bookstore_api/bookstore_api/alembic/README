@@ -1,0 +1,6 @@
+Konfigurasi Alembic untuk BookstoreAPI.
+
+Jalankan dari root proyek (sejajar dengan development.ini):
+  alembic -c development.ini revision --autogenerate -m "pesan"
+  alembic -c development.ini upgrade head
+  alembic -c development.ini downgrade -1
