@@ -2,7 +2,7 @@
 
 REST API toko buku menggunakan **Pyramid + SQLAlchemy + Alembic + Marshmallow + PostgreSQL**, dengan dua model berelasi: **Category** dan **Book**.
 
-## 1. Identitas Praktikan
+## 1. Identitas 
 
 | | |
 |---|---|
@@ -75,11 +75,11 @@ Salin file contoh konfigurasi:
 cp .env.example .env              # Windows: copy .env.example .env
 ```
 
-Isi `.env` dengan data PostgreSQL milik sendiri (password harus sama dengan password PostgreSQL di komputer Anda):
+Isi `.env` :
 
 ```ini
 DB_USER=postgres
-DB_PASSWORD=isi_password_postgres_anda
+DB_PASSWORD=sere1701
 DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=bookstore_api_db
